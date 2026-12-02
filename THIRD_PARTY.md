@@ -1,0 +1,17 @@
+# Component sources · 第三方组件
+
+`components.json` pins every boot file and tool by SHA-256. For archived components it also records the original project, archive URL, archive checksum and exact member name. The language and license of the individual projects apply to their components. The repository MIT license covers the original scripts and documentation. 组件版本、归档链接、源项目与文件哈希请查阅锁定清单，各组件依原许可使用。[Component manifest](components.json)
+
+| Component | Origin |
+|---|---|
+| Core, runtime, reset entry, validation & identity tools | OpenCorePkg 1.0.9 development DEBUG, build 963025f. [Versioned source](https://github.com/acidanthera/OpenCorePkg/tree/963025f) |
+| OpenCanopy | OpenCorePkg 1.0.8 DEBUG. [Release](https://github.com/acidanthera/OpenCorePkg/releases/tag/1.0.8) |
+| Fonts, picker labels and icons, apfs_aligned, HfsPlus | Files retrieved from pinned upstream OcBinaryData and verified before use. Unidentified custom background omitted. [Resource tree](https://github.com/acidanthera/OcBinaryData/tree/32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7) |
+| Lilu, VirtualSMC and its components, RestrictEvents, NVMeFix, WhateverGreen, BrightnessKeys, BrcmPatchRAM | Acidanthera releases/builds pinned individually by commit. [Build index](https://github.com/dortania/build-repo/tree/builds/plugins) |
+| IntelBluetoothFirmware, itlwm, HeliPort | The compiled itlwm matches the DexterSLamb build (51543d6). Its sample network profiles are cleared. [itlwm source](https://github.com/DexterSLamb/itlwm/tree/51543d6) · [IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware) · [HeliPort](https://github.com/OpenIntelWireless/HeliPort) |
+| VoodooI2C, VoodooI2CHID, VoodooInput, VoodooGPIO | Pinned VoodooI2C build. The included Info.plist defines the ELAN controller match used on this machine. [VoodooI2C source](https://github.com/VoodooI2C/VoodooI2C) |
+| ACPI, USB, CPU, EC and SD card | Machine-generated SSDTs and their disassemblies are provided with the OpCore-Simplify notice. The lid table is supplied with its ASL. [OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) · [USBToolBox](https://github.com/USBToolBox/kext) · [USBInjectAll / XHCI plist](https://github.com/RehabMan/OS-X-USB-Inject-All) · [CpuTopologyRebuild](https://github.com/b00t0x/CpuTopologyRebuild) · [ECEnabler](https://github.com/1Revenger1/ECEnabler) · [Sinetek-rtsx](https://github.com/cholonam/Sinetek-rtsx) |
+| AMFIPass | OpenCore Legacy Patcher payload v1.4.1. [Source package](https://github.com/dortania/OpenCore-Legacy-Patcher/tree/b36abba19ce8494ae0e3e036df23b960ed61e56c/payloads/Kexts/Acidanthera) |
+| NullMoth | Recovery menu helper matches the v1.14.1 upstream file. The GPU system driver is a separate 2.5.2 baseline. The project originally used the PolyForm Noncommercial license for the helper. [Helper](https://raw.githubusercontent.com/nullmoth/nvidia-macos-driver/v1.14.1/app/Resources/NullMothSafe.efi) · [2.5.2 source](https://github.com/nullmoth/nvidia-macos-driver/tree/v2.5.2) · [Driver releases](https://github.com/nullmoth/nvidia-macos-driver/releases) |
+| VoodooHDA | The baseline used system driver 3.6.8 with local controller configuration. [VoodooHDA project](https://sourceforge.net/projects/voodoohda/) |
+| BladeAUXNative | Local bridge with Lilu (BSD). Corresponding local bridge, AUX and speaker sources accompany this package. [Lilu source](https://github.com/acidanthera/Lilu) |

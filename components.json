@@ -1,0 +1,793 @@
+{
+  "archives": {
+    "07b266145906db41": {
+      "sha256": "07b266145906db41f4b13a7938fbb173ea28888cc1fa65f84417f8820adc961e",
+      "source": "https://github.com/dortania/OpenCore-Legacy-Patcher/tree/b36abba19ce8494ae0e3e036df23b960ed61e56c",
+      "url": "https://raw.githubusercontent.com/dortania/OpenCore-Legacy-Patcher/b36abba19ce8494ae0e3e036df23b960ed61e56c/payloads/Kexts/Acidanthera/AMFIPass-v1.4.1-RELEASE.zip"
+    },
+    "0d020ad354fc72f9": {
+      "sha256": "0d020ad354fc72f9143b0cc4d57335e9f3a61c9c3b1f8ccf7b332223d8a541c5",
+      "source": "https://github.com/acidanthera/VirtualSMC/tree/b5c62c2311540c529c00996d0d9cec33f8e571c9",
+      "url": "https://github.com/dortania/build-repo/releases/download/VirtualSMC-b5c62c2/VirtualSMC-1.3.9-RELEASE.zip"
+    },
+    "1ced15b42352a3a6": {
+      "sha256": "1ced15b42352a3a6c1b76ca95951f337fa79899acfb4ed80f329191716623741",
+      "source": "https://github.com/acidanthera/OcBinaryData/tree/32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7",
+      "url": "https://codeload.github.com/acidanthera/OcBinaryData/zip/32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7"
+    },
+    "2347e42fb09f2386": {
+      "sha256": "2347e42fb09f2386b47f4c02b265441bc5f3cf344d1ff168daed93a6b6c411e3",
+      "source": "https://github.com/VoodooI2C/VoodooI2C/tree/5c0c99cc451b03790c684ce6552c3f61620ad46b",
+      "url": "https://github.com/dortania/build-repo/releases/download/VoodooI2C-5c0c99c/release.zip"
+    },
+    "261aebb9dc83adb6": {
+      "sha256": "261aebb9dc83adb6515c96405653f53c3c50b09c89babdb91fb41f7b33a1cd2a",
+      "source": "https://github.com/acidanthera/Lilu/tree/0515f40b7f2a096adc85e832a4c6104fbd07f936",
+      "url": "https://github.com/dortania/build-repo/releases/download/Lilu-0515f40/Lilu-1.7.3-RELEASE.zip"
+    },
+    "35bfa75eb35eab48": {
+      "sha256": "35bfa75eb35eab48b3fe0788271b4be8ba5521d09c793324c762ff88b3041e64",
+      "source": "https://github.com/1Revenger1/ECEnabler/tree/29dcde79b51a082ab9816184eb5ccdf3c5115a97",
+      "url": "https://github.com/dortania/build-repo/releases/download/ECEnabler-29dcde7/ECEnabler-1.0.6-RELEASE.zip"
+    },
+    "368e5eb60794583c": {
+      "sha256": "368e5eb60794583c340764813bd7e8244e94d3d3c06ea5b67034addd539487f4",
+      "source": "https://github.com/VoodooI2C/VoodooI2C/releases/tag/v2.9.1",
+      "url": "https://github.com/VoodooI2C/VoodooI2C/releases/download/v2.9.1/VoodooI2C-2.9.1-RELEASE.zip"
+    },
+    "3f5f42b85703cf2c": {
+      "sha256": "3f5f42b85703cf2c08e8dcd9245a52fb4326c9f4ef335c75b49f516cbbe131c6",
+      "source": "https://github.com/acidanthera/OpenCorePkg/releases/tag/1.0.8",
+      "url": "https://github.com/acidanthera/OpenCorePkg/releases/download/1.0.8/OpenCore-1.0.8-DEBUG.zip"
+    },
+    "4a35bc9409d4bbac": {
+      "sha256": "4a35bc9409d4bbacb7a9e72127be6cc4c677b22a0399a4c430e21460e65df886",
+      "source": "https://github.com/acidanthera/OpenCorePkg/tree/963025f1382eca619412d527ad82b6d19bee70d9",
+      "url": "https://github.com/dortania/build-repo/releases/download/OpenCorePkg-963025f/OpenCore-1.0.9-DEBUG.zip"
+    },
+    "53a81964a2f7c2a2": {
+      "sha256": "53a81964a2f7c2a20c885b8f327b4d427174f322c0094462df33eac8ecdc7ba1",
+      "source": "https://github.com/OpenIntelWireless/IntelBluetoothFirmware/tree/a414375505fa3b014be32f8fca31b5bbfdf9f10f",
+      "url": "https://github.com/dortania/build-repo/releases/download/IntelBluetoothFirmware-a414375/IntelBluetoothFirmware-2.5.0-RELEASE.zip"
+    },
+    "59a1fe3d64b2e579": {
+      "sha256": "59a1fe3d64b2e57925c806985c88bb69ce0a6bbeea5980ca11551b0e7ddf55b9",
+      "source": "https://github.com/acidanthera/WhateverGreen/tree/093e76fec5655001f38b367dd22459c756ee89fa",
+      "url": "https://github.com/dortania/build-repo/releases/download/WhateverGreen-093e76f/WhateverGreen-1.7.2-RELEASE.zip"
+    },
+    "71a4bdf9d0804f16": {
+      "sha256": "71a4bdf9d0804f16f4f9a35f5b67288cd680eda44e4347cd60640f2e422299ea",
+      "source": "https://github.com/acidanthera/BrcmPatchRAM/tree/65389020769837e92e9fb939bac34bd9a3e25bb2",
+      "url": "https://github.com/dortania/build-repo/releases/download/BrcmPatchRAM-6538902/BrcmPatchRAM-2.7.3-RELEASE.zip"
+    },
+    "8c0c9b83f6f36db5": {
+      "sha256": "8c0c9b83f6f36db59a963ab91205a5d26aa9b368736b3b885ee8fa9ad90f6e9e",
+      "source": "https://github.com/acidanthera/NVMeFix/tree/48622207fb2bd4e2132013eacfcea70b726189ba",
+      "url": "https://github.com/dortania/build-repo/releases/download/NVMeFix-4862220/NVMeFix-1.1.4-RELEASE.zip"
+    },
+    "8fc2be5041801cc4": {
+      "sha256": "8fc2be5041801cc4fbf481153034b975ed18e02af312d6316531ee859f764126",
+      "source": "https://github.com/acidanthera/BrightnessKeys/tree/37bdf473b4cb33c804760125795aa591bb0c9835",
+      "url": "https://github.com/dortania/build-repo/releases/download/BrightnessKeys-37bdf47/BrightnessKeys-1.0.4-RELEASE.zip"
+    },
+    "91709ab1898ac743": {
+      "sha256": "91709ab1898ac7437c83480a0d43de945401ccf8aa7f0a9c1081aea01099597d",
+      "source": "https://github.com/cholonam/Sinetek-rtsx/releases/tag/Releases/v9.0",
+      "url": "https://github.com/cholonam/Sinetek-rtsx/releases/download/Releases/v9.0/Sinetek-rtsx-9.0.zip"
+    },
+    "a1d1425cabb11ce6": {
+      "sha256": "a1d1425cabb11ce600c3a357131505b00c291f81b883aac2f1fb2ceb40a6b068",
+      "source": "https://github.com/DexterSLamb/itlwm/tree/51543d6",
+      "url": "https://github.com/DexterSLamb/itlwm/releases/download/v2.3.0/itlwm-v2.3.0-51543d6.zip"
+    },
+    "c25d07464d2c9adf": {
+      "sha256": "c25d07464d2c9adf120dbf13a50321ff1bdb273290a5e82235eef4740db7b911",
+      "source": "https://github.com/b00t0x/CpuTopologyRebuild/releases/tag/2.0.2",
+      "url": "https://github.com/b00t0x/CpuTopologyRebuild/releases/download/2.0.2/CpuTopologyRebuild-2.0.2-RELEASE.zip"
+    },
+    "c315a3a5acfd496d": {
+      "sha256": "c315a3a5acfd496dd97d0d19b4fbd1d487103d2fd541c5651583d4c9cebcfe07",
+      "source": "https://github.com/USBToolBox/kext/releases/tag/1.2.0",
+      "url": "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip"
+    },
+    "e5a8c15adeba9251": {
+      "sha256": "e5a8c15adeba9251be2709899214fe7fd847f6d38fca6c09adb65e9b2af64f0a",
+      "source": "https://github.com/acidanthera/RestrictEvents/tree/9265e787bbd288ef6f7d5cee2cb77e751377b4ef",
+      "url": "https://github.com/dortania/build-repo/releases/download/RestrictEvents-9265e78/RestrictEvents-1.1.7-RELEASE.zip"
+    }
+  },
+  "files": {
+    "EFI/BOOT/.contentFlavour": {
+      "archive": "3f5f42b85703cf2c",
+      "member": "X64/EFI/OC/.contentFlavour",
+      "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+    },
+    "EFI/BOOT/.contentVisibility": {
+      "archive": "3f5f42b85703cf2c",
+      "member": "X64/EFI/OC/.contentVisibility",
+      "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+    },
+    "EFI/BOOT/BOOTx64.efi": {
+      "archive": "4a35bc9409d4bbac",
+      "member": "X64/EFI/BOOT/BOOTx64.efi",
+      "sha256": "c4c8e264ad0f59ea9acd17f48457b1f30dd0b08439e5ac960dcc2043288236e2"
+    },
+    "EFI/OC/.contentFlavour": {
+      "archive": "3f5f42b85703cf2c",
+      "member": "X64/EFI/OC/.contentFlavour",
+      "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+    },
+    "EFI/OC/.contentVisibility": {
+      "archive": "3f5f42b85703cf2c",
+      "member": "X64/EFI/OC/.contentVisibility",
+      "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+    },
+    "EFI/OC/ACPI/SSDT-EC.aml": {
+      "sha256": "4bfab6cb576daa492f7ac83d66525813c95d920b21900db992a80a7c64352f6b",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-GPI0.aml": {
+      "sha256": "8602942069a920c2e30286f79840bf33196cf614905104dfb56d2744f7f717a4",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-LID-EC.aml": {
+      "sha256": "7c899cf61c318a1d8e8a568601fa1372b92da3a0dcda946166d23f64091b1684",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-MCHC.aml": {
+      "sha256": "79a58ef8c46949b669fe591dfa869f15fb7d310c99e0e69e866b5c9e33848f42",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-PLUG-ALT.aml": {
+      "sha256": "9ee515810693c6f7a5baa35f28cd1f0579a47d8b5e8f1efe898e9d6a31adcf2a",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-RTCAWAC.aml": {
+      "sha256": "4da801f5121a26c396940bf2e20ed95f856bdab95fd22016985298d106669d29",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-SBUS.aml": {
+      "sha256": "685c206d4b2e2bd36edc5153092c03199cf3fa9ded5329db06c521f2756dfbfe",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-USB-Reset.aml": {
+      "sha256": "d5325a3fcf603ad33dee28b2de5928aaddabd23e211beb72686f6e49120c11d1",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-USBX.aml": {
+      "sha256": "a295f9f862ba6ee27e962d0477e7703d44a592b37f0dce5ae997605e819714a0",
+      "template": true
+    },
+    "EFI/OC/ACPI/SSDT-XOSI.aml": {
+      "sha256": "862c7e74a1d6464f6f8e0a6ec4cb0935b71e7c75f52926e8a333bd5b00a75813",
+      "template": true
+    },
+    "EFI/OC/Drivers/HfsPlus.efi": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Drivers/HfsPlus.efi",
+      "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f"
+    },
+    "EFI/OC/Drivers/OpenCanopy.efi": {
+      "archive": "3f5f42b85703cf2c",
+      "member": "X64/EFI/OC/Drivers/OpenCanopy.efi",
+      "sha256": "59f4089b2dbda897eac77e97eb400e4cf83530949bd22500399b12f9e48a4310"
+    },
+    "EFI/OC/Drivers/OpenRuntime.efi": {
+      "archive": "4a35bc9409d4bbac",
+      "member": "X64/EFI/OC/Drivers/OpenRuntime.efi",
+      "sha256": "12b9c3048bf4cd21133765bdc1355db513d7c60430347defcade1445e2a0b693"
+    },
+    "EFI/OC/Drivers/ResetNvramEntry.efi": {
+      "archive": "4a35bc9409d4bbac",
+      "member": "X64/EFI/OC/Drivers/ResetNvramEntry.efi",
+      "sha256": "5217eff381595ecd1a642d735c4179870c69a72c1302cc38279e034d4bc0a95f"
+    },
+    "EFI/OC/Drivers/apfs_aligned.efi": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Drivers/apfs_aligned.efi",
+      "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408"
+    },
+    "EFI/OC/Kexts/AMFIPass.kext/Contents/Info.plist": {
+      "archive": "07b266145906db41",
+      "member": "AMFIPass.kext/Contents/Info.plist",
+      "sha256": "eb3fda04c0e8c8ce0ef4cfc984dcfb771db6aee476d379bd4bc3b7a74a00e4e9"
+    },
+    "EFI/OC/Kexts/AMFIPass.kext/Contents/MacOS/AMFIPass": {
+      "archive": "07b266145906db41",
+      "member": "AMFIPass.kext/Contents/MacOS/AMFIPass",
+      "sha256": "4c35bc196d35c69b5f9dca83fe733801211c7828716f51585c7f5450039ca884"
+    },
+    "EFI/OC/Kexts/AMFIPass.kext/Contents/_CodeSignature/CodeResources": {
+      "archive": "368e5eb60794583c",
+      "member": "VoodooI2CSynaptics.kext/Contents/_CodeSignature/CodeResources",
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "EFI/OC/Kexts/BladeAUXNative.kext/Contents/Info.plist": {
+      "sha256": "3bafcbaf69a939b6287147b05336cac459a0d6e19ee11ce669efd3443e17ebfe",
+      "template": true
+    },
+    "EFI/OC/Kexts/BladeAUXNative.kext/Contents/MacOS/BladeAUXNative": {
+      "sha256": "7fffc958d704692534a2f974cb6b80727ae43809d9fa41532e9ad2976da0e1fb",
+      "template": true
+    },
+    "EFI/OC/Kexts/BlueToolFixup.kext/Contents/Info.plist": {
+      "archive": "71a4bdf9d0804f16",
+      "member": "BlueToolFixup.kext/Contents/Info.plist",
+      "sha256": "2a288565db22a8b46cfbf893a9bd2baa3ba8d32e184aa406f2ff52a487df2f85"
+    },
+    "EFI/OC/Kexts/BlueToolFixup.kext/Contents/MacOS/BlueToolFixup": {
+      "archive": "71a4bdf9d0804f16",
+      "member": "BlueToolFixup.kext/Contents/MacOS/BlueToolFixup",
+      "sha256": "e11fc0299c230e716fbbb9d2eb6df54c1494338a9201f903bab22c410ff57f0b"
+    },
+    "EFI/OC/Kexts/BrightnessKeys.kext/Contents/Info.plist": {
+      "archive": "8fc2be5041801cc4",
+      "member": "BrightnessKeys.kext/Contents/Info.plist",
+      "sha256": "f055eb6f0caff1a8c4ccbdccf337a0a177b751050fb0ad4dda3d750d0b1f6d62"
+    },
+    "EFI/OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": {
+      "archive": "8fc2be5041801cc4",
+      "member": "BrightnessKeys.kext/Contents/MacOS/BrightnessKeys",
+      "sha256": "f47210181030a6005ccb17c125dbe81b359c2c9fd74c12b99b860b8b5f44a72a"
+    },
+    "EFI/OC/Kexts/CpuTopologyRebuild.kext/Contents/Info.plist": {
+      "archive": "c25d07464d2c9adf",
+      "member": "CpuTopologyRebuild.kext/Contents/Info.plist",
+      "sha256": "36ee8b76c43df4a9390163b410d80acd05af4f815f2b71c3ec0e67f9fb76e2f4"
+    },
+    "EFI/OC/Kexts/CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild": {
+      "archive": "c25d07464d2c9adf",
+      "member": "CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild",
+      "sha256": "0e36496ff627db53002ad04bd8e1e910909e083e587609fb9b472d5f2d7bde07"
+    },
+    "EFI/OC/Kexts/ECEnabler.kext/Contents/Info.plist": {
+      "archive": "35bfa75eb35eab48",
+      "member": "ECEnabler.kext/Contents/Info.plist",
+      "sha256": "88c3779139c880b0621d886eb46ad35200b5db50cd250bd70ab9b0c51a5d0586"
+    },
+    "EFI/OC/Kexts/ECEnabler.kext/Contents/MacOS/ECEnabler": {
+      "archive": "35bfa75eb35eab48",
+      "member": "ECEnabler.kext/Contents/MacOS/ECEnabler",
+      "sha256": "9ee3c3ea59b95c248d1e7425afe3fe1beaaa666274516e562397932b4bfe43f0"
+    },
+    "EFI/OC/Kexts/IntelBTPatcher.kext/Contents/Info.plist": {
+      "archive": "53a81964a2f7c2a2",
+      "member": "IntelBTPatcher.kext/Contents/Info.plist",
+      "sha256": "fdc14c5cf19f31e958534843c23d907fb560c6f24a4cef402bf99bf8b2045b8c"
+    },
+    "EFI/OC/Kexts/IntelBTPatcher.kext/Contents/MacOS/IntelBTPatcher": {
+      "archive": "53a81964a2f7c2a2",
+      "member": "IntelBTPatcher.kext/Contents/MacOS/IntelBTPatcher",
+      "sha256": "441907ed9270e88b1c63f00a9c1d3c08a29ec75f0f1eeec843e47237391ca7ed"
+    },
+    "EFI/OC/Kexts/IntelBluetoothFirmware.kext/Contents/Info.plist": {
+      "archive": "53a81964a2f7c2a2",
+      "member": "IntelBluetoothFirmware.kext/Contents/Info.plist",
+      "sha256": "ef1b51f03f262d6d35bc824c869e02b607d53b76017ec521bf1452e9833ad8f4"
+    },
+    "EFI/OC/Kexts/IntelBluetoothFirmware.kext/Contents/MacOS/IntelBluetoothFirmware": {
+      "archive": "53a81964a2f7c2a2",
+      "member": "IntelBluetoothFirmware.kext/Contents/MacOS/IntelBluetoothFirmware",
+      "sha256": "ad1765c4cef560820a36834e5905ef43a2f8dcd74cc86a0d2ee9bf3449a44c30"
+    },
+    "EFI/OC/Kexts/Lilu.kext/Contents/Info.plist": {
+      "archive": "261aebb9dc83adb6",
+      "member": "Lilu.kext/Contents/Info.plist",
+      "sha256": "c35d818b19efeb0c75cf8a38786e24224c73ea720b941d02896b9bbddb370d74"
+    },
+    "EFI/OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": {
+      "archive": "261aebb9dc83adb6",
+      "member": "Lilu.kext/Contents/MacOS/Lilu",
+      "sha256": "e3f00df5aca98c70363489292514f088ae3b667417c9c5afdd33799ff09390bd"
+    },
+    "EFI/OC/Kexts/NVMeFix.kext/Contents/Info.plist": {
+      "archive": "8c0c9b83f6f36db5",
+      "member": "NVMeFix.kext/Contents/Info.plist",
+      "sha256": "497be1345c277df6cd131715e39c12c834ad22237b94a82d50b2039e10549d67"
+    },
+    "EFI/OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": {
+      "archive": "8c0c9b83f6f36db5",
+      "member": "NVMeFix.kext/Contents/MacOS/NVMeFix",
+      "sha256": "d32c743220011f162ac104cdf73b1bce71cca77459a54553e461b89b9837a4d6"
+    },
+    "EFI/OC/Kexts/RestrictEvents.kext/Contents/Info.plist": {
+      "archive": "e5a8c15adeba9251",
+      "member": "RestrictEvents.kext/Contents/Info.plist",
+      "sha256": "b54d03226e167056264f627e5fc58452ebfa1549f21356eec48e1516ed808484"
+    },
+    "EFI/OC/Kexts/RestrictEvents.kext/Contents/MacOS/RestrictEvents": {
+      "archive": "e5a8c15adeba9251",
+      "member": "RestrictEvents.kext/Contents/MacOS/RestrictEvents",
+      "sha256": "8a244c696234c4ae1dec7c318664c57b685f9d2501e8bb6649ec805b21e9fa3a"
+    },
+    "EFI/OC/Kexts/SMCBatteryManager.kext/Contents/Info.plist": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCBatteryManager.kext/Contents/Info.plist",
+      "sha256": "cb574efbba6ce898bc11bb98fa00f7df87aab4a257e289aad7483aeb4dfb743d"
+    },
+    "EFI/OC/Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager",
+      "sha256": "791d81018a5374ddc63b8d97ba976e03bab6d241fec08ec3487e4c4e74fc24e4"
+    },
+    "EFI/OC/Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl",
+      "sha256": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b"
+    },
+    "EFI/OC/Kexts/SMCLightSensor.kext/Contents/Info.plist": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCLightSensor.kext/Contents/Info.plist",
+      "sha256": "4bea4e7a033574af054511bc922cd1ddc3ae8f783e6ca12a67a7715dd3830cfb"
+    },
+    "EFI/OC/Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor",
+      "sha256": "b3aca78cd5aca2fb4229bb7fb1258bb04f54af391605d29dac92438193346606"
+    },
+    "EFI/OC/Kexts/SMCProcessor.kext/Contents/Info.plist": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCProcessor.kext/Contents/Info.plist",
+      "sha256": "8eac4b276b9bcbaf81a4508dbb57e3417e3a1d85f76cdde3aa6e84cf7ffa3e76"
+    },
+    "EFI/OC/Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor",
+      "sha256": "dcf738671431721692f752e3df43acaaa02c93788ae7b21153504b07db01be32"
+    },
+    "EFI/OC/Kexts/SMCSuperIO.kext/Contents/Info.plist": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCSuperIO.kext/Contents/Info.plist",
+      "sha256": "16a44599792ca7e1ab87e8826a9cd20b6440a311a71dab0087d6d0e03f044346"
+    },
+    "EFI/OC/Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO",
+      "sha256": "47cb7faae29bef311d4befe979f9f25a161a8cb3e1dd257be3673296490ba0ee"
+    },
+    "EFI/OC/Kexts/Sinetek-rtsx.kext/Contents/Info.plist": {
+      "archive": "91709ab1898ac743",
+      "member": "Release/Sinetek-rtsx.kext/Contents/Info.plist",
+      "sha256": "7009140b96a14f423823ff310fa7b8c4abe34b091606c35fad2b334563c65352"
+    },
+    "EFI/OC/Kexts/Sinetek-rtsx.kext/Contents/MacOS/Sinetek-rtsx": {
+      "archive": "91709ab1898ac743",
+      "member": "Release/Sinetek-rtsx.kext/Contents/MacOS/Sinetek-rtsx",
+      "sha256": "909d7f7bcb504781c2a85abdcd01cc53bfa1770d9295e6d8addd487a21461bb4"
+    },
+    "EFI/OC/Kexts/Sinetek-rtsx.kext/Contents/_CodeSignature/CodeResources": {
+      "archive": "368e5eb60794583c",
+      "member": "VoodooI2CSynaptics.kext/Contents/_CodeSignature/CodeResources",
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "EFI/OC/Kexts/USBToolBox.kext/Contents/Info.plist": {
+      "archive": "c315a3a5acfd496d",
+      "member": "USBToolBox.kext/Contents/Info.plist",
+      "sha256": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3"
+    },
+    "EFI/OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": {
+      "archive": "c315a3a5acfd496d",
+      "member": "USBToolBox.kext/Contents/MacOS/USBToolBox",
+      "sha256": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7"
+    },
+    "EFI/OC/Kexts/UTBDefault.kext/Contents/Info.plist": {
+      "archive": "c315a3a5acfd496d",
+      "member": "UTBDefault.kext/Contents/Info.plist",
+      "sha256": "e831e8bc5b05d8ca6283909413368e1e5f12d7cd8473600fa3b9cc634157582a"
+    },
+    "EFI/OC/Kexts/UTBMap.kext/Contents/Info.plist": {
+      "sha256": "0361feb910b88ee769d1640c86ec746f57f628861d524845f98cbfef04914cdf",
+      "template": true
+    },
+    "EFI/OC/Kexts/VirtualSMC.kext/Contents/Info.plist": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/VirtualSMC.kext/Contents/Info.plist",
+      "sha256": "332234697a5353dcbc697ba9d90eef1ec381b1fd72e5134399880eedb00d9e58"
+    },
+    "EFI/OC/Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC": {
+      "archive": "0d020ad354fc72f9",
+      "member": "Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC",
+      "sha256": "bf91e9542b86c20acaf210353a93742291c49328e2d14b03fa0fa4fc52b3b5ce"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/Info.plist": {
+      "sha256": "711e1687cdf9d1bc330f3ef294bc43c314cfc77554b6e2ac4f3022282c356d4b",
+      "template": true
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/MacOS/VoodooI2C": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2C.kext/Contents/MacOS/VoodooI2C",
+      "sha256": "dbb7865eec4eeb0ea4e303789407c8cbbbfa3a944780191bd9943279c64ebe9f"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist",
+      "sha256": "d1c7ba4402b9200917d9c18290b6d04b90b5afc1a6f00b8a9be00916a0d27893"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO",
+      "sha256": "c29472606eb6c86f24bf927cada8f1a78107b2659bad813671bd73eb01163643"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/_CodeSignature/CodeResources": {
+      "archive": "368e5eb60794583c",
+      "member": "VoodooI2CSynaptics.kext/Contents/_CodeSignature/CodeResources",
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist",
+      "sha256": "2cb3ea0411d3c49b6a868f5d4d76bdc238b62340bc3015c7dbab9364776bd2ff"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices",
+      "sha256": "0dda79836a5ec2b1b60cacb27c2a7e022993b9983a3689f6b0826505c51c5e1e"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/_CodeSignature/CodeResources": {
+      "archive": "368e5eb60794583c",
+      "member": "VoodooI2CSynaptics.kext/Contents/_CodeSignature/CodeResources",
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist",
+      "sha256": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput",
+      "sha256": "b20f06a6f344ef303dde4b7026a41fc6c1d220ebb5b7da3c3d9ac1d2bdadda9e"
+    },
+    "EFI/OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+      "archive": "368e5eb60794583c",
+      "member": "VoodooI2CSynaptics.kext/Contents/_CodeSignature/CodeResources",
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "EFI/OC/Kexts/VoodooI2CHID.kext/Contents/Info.plist": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2CHID.kext/Contents/Info.plist",
+      "sha256": "a968984eaeb0caf782c388baf4a05445e8da9214792e72f32859a8b3468cccf4"
+    },
+    "EFI/OC/Kexts/VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID": {
+      "archive": "2347e42fb09f2386",
+      "member": "VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID",
+      "sha256": "1ba930b05d5c786b97353a63767fab090125d8d3e665443db4e07e46ab8b2e53"
+    },
+    "EFI/OC/Kexts/VoodooI2CHID.kext/Contents/_CodeSignature/CodeResources": {
+      "archive": "368e5eb60794583c",
+      "member": "VoodooI2CSynaptics.kext/Contents/_CodeSignature/CodeResources",
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "EFI/OC/Kexts/WhateverGreen.kext/Contents/Info.plist": {
+      "archive": "59a1fe3d64b2e579",
+      "member": "WhateverGreen.kext/Contents/Info.plist",
+      "sha256": "095ab1f708f02b5af96702c8460066a46d9c3f73524b0acc6b6ff9cd8b5f069f"
+    },
+    "EFI/OC/Kexts/WhateverGreen.kext/Contents/MacOS/WhateverGreen": {
+      "archive": "59a1fe3d64b2e579",
+      "member": "WhateverGreen.kext/Contents/MacOS/WhateverGreen",
+      "sha256": "059967ba94fba6cbf3c2cdf40fb4277e00a2a42bc1aa250e632103acbc3efdd0"
+    },
+    "EFI/OC/Kexts/XHCI-unsupported.kext/Contents/Info.plist": {
+      "sha256": "00fe5c096dbc349544260b205464c068b2a81ecf7541be4412ea7a752dd2cfd0",
+      "template": true
+    },
+    "EFI/OC/Kexts/itlwm.kext/Contents/Info.plist": {
+      "sha256": "b6c2324693a577424505b2396d40ea2a7057c36c5d501c624703c6abad2015ae",
+      "template": true
+    },
+    "EFI/OC/Kexts/itlwm.kext/Contents/MacOS/itlwm": {
+      "archive": "a1d1425cabb11ce6",
+      "member": "itlwm.kext/Contents/MacOS/itlwm",
+      "sha256": "e4fd02a6ef73aa23c523f49fe340bb67e0e38f69edb4e2bf91d9c56ec1ccb5bc"
+    },
+    "EFI/OC/OpenCore.efi": {
+      "archive": "4a35bc9409d4bbac",
+      "member": "X64/EFI/OC/OpenCore.efi",
+      "sha256": "a3b4e04310578c6b35cbebb46dbbf5aa4bd7ad53d10c46005c1251cd1fa63e19"
+    },
+    "EFI/OC/Resources/Font/Font_1x.bin": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Font/Font_1x.bin",
+      "sha256": "5c25792248d6d2d6e538ab795d05cdc96cb871ca28fe38fa040ff98fec624e95"
+    },
+    "EFI/OC/Resources/Font/Font_1x.png": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Font/Font_1x.png",
+      "sha256": "702a639bdef7cf93d6145d08af7a8092c4707c08cfba3769253f1c0bb19b1b94"
+    },
+    "EFI/OC/Resources/Font/Font_2x.bin": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Font/Font_2x.bin",
+      "sha256": "b36ad2b2dcdde146759452d2514b7f7800b9c6898fa284566965d69f611bb188"
+    },
+    "EFI/OC/Resources/Font/Font_2x.png": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Font/Font_2x.png",
+      "sha256": "4fb45cd7c411a0fa2fca0ea4c1fc2a0130f8af0bcdc71274ec80fbb19f14ac4e"
+    },
+    "EFI/OC/Resources/Font/Terminus.hex": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Font/Terminus.hex",
+      "sha256": "b735876e698c5bf1ee3445efafd87d834b5fb68e40788f477bcbd8bc7ce0086d"
+    },
+    "EFI/OC/Resources/Font/TerminusCore.hex": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Font/TerminusCore.hex",
+      "sha256": "564b9c0dabfb1f70f557b510161b489a287f75c8e5787351329347b5448a484b"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/AppleRecv.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/NetworkBoot.icns",
+      "sha256": "fc180d0432bad63b9107d7a76a23156ca4c14e9ac5c01f924ef6ba372a3073da"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/AppleTM.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/AppleTM.icns",
+      "sha256": "64f31d67d65d2351309bc32f44c4972b48510b3b245f9265e3ce3b57ce7ebb0c"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/BtnFocus.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/Syrah/BtnFocus.icns",
+      "sha256": "212e108c036baeda95163239b3f7ba7850c8681f4d2e1a490f45123ba9bbccdf"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Cursor.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Cursor.icns",
+      "sha256": "26ae7219502f3d5afabf8b419347bc82d0ba26a144ac2d07e01f7d291eff600d"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Dot.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Dot.icns",
+      "sha256": "01a532a925dccee47ddddcff2e0cf5bb99d8511d223ea73bae98b398def50383"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Enter.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Enter.icns",
+      "sha256": "e9d470bf199b55f5b69d87cac644a6c2eab16972046b4785399a2781c9b960f4"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/ExtAppleRecv.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/ExtAppleRecv.icns",
+      "sha256": "62374830c08e1c55a4bd38e10c8861664927d3322f7ad38e13f7ca1e5909011b"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/ExtAppleTM.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/ExtAppleTM.icns",
+      "sha256": "7c821d9f307e4dd0305c7e7271bf990f727a654541957905a76fd6004badc830"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/ExtHardDrive.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/ExtHardDrive.icns",
+      "sha256": "fb8a9d0a558deb0919d9634c509ccfada0957e288a99dd5245bf98e3c8307710"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/FirmwareSettings.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/NetworkBoot.icns",
+      "sha256": "fc180d0432bad63b9107d7a76a23156ca4c14e9ac5c01f924ef6ba372a3073da"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/HardDrive.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/HardDrive.icns",
+      "sha256": "31bc2517fcda7815df6735d6335f396991a73924cda0a4e0467de323f33f9b43"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Left.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Left.icns",
+      "sha256": "e1164d66ee772488c0063d62944551dc822583a6fd821d933431c5b6506021b7"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Lock.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Lock.icns",
+      "sha256": "b5cc458e76b6084e3c9b7e9d487c1eb3fda6e4e75d4f2814bf77c03a07d0fd1c"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/NetworkBoot.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/NetworkBoot.icns",
+      "sha256": "fc180d0432bad63b9107d7a76a23156ca4c14e9ac5c01f924ef6ba372a3073da"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/OpticalDrive.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/OpticalDrive.icns",
+      "sha256": "680cadd001ecde81a229efa4010993fa24a1e750c69a7e8b89864aeafda4edea"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Password.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Password.icns",
+      "sha256": "41f06cfdda896309ce5e9b5090aeb9c27ec122e611b3ee6781800c30a9249554"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Restart.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/Syrah/Restart.icns",
+      "sha256": "e209f499b0b7146681c7e2e6bdfb704cad77a5a53c3e5d54f4e2619130b203c9"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Right.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Right.icns",
+      "sha256": "e4fd0804750b2bdb200a5a330fdb7e6215d15078ad2636bd59f6a42a7fafe072"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Selected.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Selected.icns",
+      "sha256": "4ab8d03666fcffd97ae186ece59345a37026ec29fb92b3bf44e008756d164a46"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Selector.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Selector.icns",
+      "sha256": "4e04c037b144f4280a139650334f906d2a061e9c4e3219a3883c9c6cd3ac1fdb"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/SetDefault.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/SetDefault.icns",
+      "sha256": "67d3fc19ee6dbec418707622a46e0e2a13d1655c9cd3c84086fc6c6f5f3dc43a"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Shell.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Shell.icns",
+      "sha256": "a0c5aec926f6e464b36c616f3db13f0c221f398ceb4837cb8da143e041417a09"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/ShutDown.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/Syrah/ShutDown.icns",
+      "sha256": "bb45a9e0150df64103c4983471e73525b7fb9e32563714ab14af67c1f806002d"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Tool.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Tool.icns",
+      "sha256": "5fbc68bf73fae6827666691df931285cb94fdece85460c9704b64870967c1985"
+    },
+    "EFI/OC/Resources/Image/Acidanthera/GoldenGate/Windows.icns": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Image/Acidanthera/GoldenGate/Windows.icns",
+      "sha256": "2243e220039646a582304ce66619e1cfa758394e6f3abb58b93ab9eb1164ab90"
+    },
+    "EFI/OC/Resources/Label/Apple.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Apple.l2x",
+      "sha256": "6aa42eb95f29e079d9c8cc3d0f7389e86bb2687a22d8b1f998e4cc887b0ff01d"
+    },
+    "EFI/OC/Resources/Label/Apple.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Apple.lbl",
+      "sha256": "05ebabf70939c3192689dd8e10ed67ee126bef9b0011a11b8a5b1fb6cb07b159"
+    },
+    "EFI/OC/Resources/Label/AppleRecv.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/AppleRecv.l2x",
+      "sha256": "e392929ade151bd3a9aa1be5af3172cd8b62ea4d5a71d0f5d23284eeed4b068c"
+    },
+    "EFI/OC/Resources/Label/AppleRecv.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/AppleRecv.lbl",
+      "sha256": "64d97c131c4898e9658dcaed6f41d18fdc99c2f3ce57b6c17fe51582ad6ab8dc"
+    },
+    "EFI/OC/Resources/Label/AppleTM.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/AppleTM.l2x",
+      "sha256": "be554bcb496358e27afc22c104a8b7b53b278b7cd235048b032de0ac9bf715e7"
+    },
+    "EFI/OC/Resources/Label/AppleTM.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/AppleTM.lbl",
+      "sha256": "14740dfb9ae756da0bbe711849698e4ffadce1af579b4acf8782f4148a9a76d0"
+    },
+    "EFI/OC/Resources/Label/EFIBoot.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/EFIBoot.l2x",
+      "sha256": "b54ab5ad6efaa91faaad7548f5123c6e7a8259f967016b469e10e0093838219e"
+    },
+    "EFI/OC/Resources/Label/EFIBoot.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/EFIBoot.lbl",
+      "sha256": "65ccb5c20f0d66a66651a710872e8a907d7d41b7049c647d620bcad2ca8e35b0"
+    },
+    "EFI/OC/Resources/Label/FirmwareSettings.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/FirmwareSettings.l2x",
+      "sha256": "b394d10906753ac6b4b2093a3faa910f47c63b66a75d158af7c9b4bc5bb44f7d"
+    },
+    "EFI/OC/Resources/Label/FirmwareSettings.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/FirmwareSettings.lbl",
+      "sha256": "684cf28697853dde9a7b0dd808abdf9f3a1addc92cd18bd7cfc967ef2cf2e1e0"
+    },
+    "EFI/OC/Resources/Label/NetworkBoot.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/NetworkBoot.l2x",
+      "sha256": "97d240031c58bd57212e6ce6669d09d65227aab5925bbf774fdae52f750b2fc3"
+    },
+    "EFI/OC/Resources/Label/NetworkBoot.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/NetworkBoot.lbl",
+      "sha256": "4c43c69b135197fbaf8ab07f16e20caeb49f487300fd223215bcbc61a37927b2"
+    },
+    "EFI/OC/Resources/Label/Other.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Other.l2x",
+      "sha256": "6d3a2a558fee3182b56d92112978d6df263fafc5088bfbcab4cc487e5a91bcf1"
+    },
+    "EFI/OC/Resources/Label/Other.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Other.lbl",
+      "sha256": "9aa2273bf7f99fbabc7ee9040c5ce8990945c092f8431611aa572616827f7fca"
+    },
+    "EFI/OC/Resources/Label/ResetNVRAM.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/ResetNVRAM.l2x",
+      "sha256": "85830a7a31ec8e232bb894d15a56f58211982c3f675a3eb6fe8190f403000643"
+    },
+    "EFI/OC/Resources/Label/ResetNVRAM.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/ResetNVRAM.lbl",
+      "sha256": "c7f13025cc256d057a0262a080ec0ed933fff720218bbf47c8762f2fe4350098"
+    },
+    "EFI/OC/Resources/Label/SIPDisabled.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/SIPDisabled.l2x",
+      "sha256": "49eeda24c9b7b6253186331f9c3eff8bbab7287dbba0caa1b8cd57df10af4318"
+    },
+    "EFI/OC/Resources/Label/SIPDisabled.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/SIPDisabled.lbl",
+      "sha256": "4b15858879b7e012719cfd8b70928db011464d7482116b948f48c9b7b5b033a4"
+    },
+    "EFI/OC/Resources/Label/SIPEnabled.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/SIPEnabled.l2x",
+      "sha256": "f22ce9288f8859aa0ce7609e4e20d36c3129fa580056a1c7a783aa65bb900430"
+    },
+    "EFI/OC/Resources/Label/SIPEnabled.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/SIPEnabled.lbl",
+      "sha256": "5055101c0062c6111a5348ebefc167406050c86ca07c51880dd25879d531be57"
+    },
+    "EFI/OC/Resources/Label/Shell.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Shell.l2x",
+      "sha256": "88bfe376d4d3efcc1ae36875b7ae0dc1fdf27f7a3c2d859b0b8a5f87f63ad1bf"
+    },
+    "EFI/OC/Resources/Label/Shell.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Shell.lbl",
+      "sha256": "ef2b6cd9fc4e11c3ed558555fcfbe9fb3377fd5d87212ceb5e1dc1fa945e0445"
+    },
+    "EFI/OC/Resources/Label/Tool.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Tool.l2x",
+      "sha256": "2fd447ae24b4c1b43a631f5a116a1b5a59c58f49959fce4c5fed7e774f07bf24"
+    },
+    "EFI/OC/Resources/Label/Tool.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Tool.lbl",
+      "sha256": "8009b579c70b91f032912694dd25da86bde6c194df1765914d099d8d8e4e7b35"
+    },
+    "EFI/OC/Resources/Label/Windows.l2x": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Windows.l2x",
+      "sha256": "c64885a9f5b7717321a49927de98f14d19cbb7ae121a1d0f9f62d7d74daf43e0"
+    },
+    "EFI/OC/Resources/Label/Windows.lbl": {
+      "archive": "1ced15b42352a3a6",
+      "member": "OcBinaryData-32500d5e3313f11cad00351ba1c6f9a4aa6cb0f7/Resources/Label/Windows.lbl",
+      "sha256": "a19afffbcff69562165a6ec37125f07b140dc58f0f14d1522c326c5cab3c09b3"
+    },
+    "EFI/OC/Tools/NullMothSafe.efi": {
+      "raw": "https://raw.githubusercontent.com/nullmoth/nvidia-macos-driver/v1.14.1/app/Resources/NullMothSafe.efi",
+      "sha256": "f99c1fa37693521d414c000059d69f991740bce9d33507da8f7b5113689d3f70"
+    },
+    "EFI/OC/config.plist": {
+      "sha256": "6bde5d6a3f0acd7b7a027afe48518b8c2e3d4759e490505247c470e84e2adbc5",
+      "template": true
+    },
+    "tools/macserial": {
+      "archive": "4a35bc9409d4bbac",
+      "member": "Utilities/macserial/macserial",
+      "sha256": "54dcbd20da6d06e88d3711fbc31e4f1f504dfadda490c4cb88a43c7c82491ac3"
+    },
+    "tools/ocvalidate": {
+      "archive": "4a35bc9409d4bbac",
+      "member": "Utilities/ocvalidate/ocvalidate",
+      "sha256": "a238a0ee9ed0abeb83bd2d26bcb6980ccff31b31db6ef0f74051312189808b51"
+    }
+  }
+}
