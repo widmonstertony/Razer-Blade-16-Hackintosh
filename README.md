@@ -18,11 +18,11 @@
 
 机型 / Hardware: Razer Blade 16 (2023), i9-13950HX, RTX 4090 Laptop, AUO 06AF:8EA6, Intel AX211, ELAN0406. macOS Tahoe 26.7.1 (25G241). 核对日期 / Audit: 2026-12-02.
 
-左栏记录升级前该次启动实际加载的内核扩展，以及已启动配置对应的 EFI 文件和系统组件。右栏记录重装包准备部署的文件和开关。新版显卡和蓝牙的真机结果要在下一次启动后验证。**Booted baseline** identifies the pre-upgrade boot and its companion files. **Kit target** identifies the staged files. GPU and Bluetooth operation on the target build awaits a hardware reboot test.
+左栏记录升级前该次启动实际加载的内核扩展，以及已启动配置对应的 EFI 文件和系统组件。右栏记录本机升级与私有重装包选用的文件和开关。新版显卡和蓝牙的真机结果要在下一次启动后验证。**Booted baseline** identifies the pre-upgrade boot and its companion files. **Kit target** identifies the files selected for the original machine and its private reinstall kit. GPU and Bluetooth operation on the target build awaits a hardware reboot test.
 
-**公开构建和原机部署 / Public build and deployment.** `prepare.py` 构建清单锁定的公开 EFI 基线。原机的内置 EFI 已写入新版 OpenCore、Lilu、VoodooI2C 和蓝牙配置并读回核对。本机系统驱动升级载荷包含 RTX 3.1 及 GSP 620.70.06。本次启动读到的四项 GPU 扩展仍是 2.5.2；下次启动后需要分别验收 GPU 加速、120 Hz、背光、关屏与蓝牙。
+**公开构建和原机部署 / Public build and deployment.** `prepare.py` 构建清单锁定的公开 EFI 基线。原机的内置 EFI 已写入新版 OpenCore、Lilu、VoodooI2C 和蓝牙配置并读回核对。系统盘的辅助内核集合（AuxKC）已读回四项 3.1 GPU 扩展和 3.6.9d5 音频扩展。配套 GSP 620.70.06 固件和适配 3.1 的亮度控制器也已写入。当前会话仍在运行升级前的 2.5.2，GPU 加速、120 Hz、背光、关屏唤亮和蓝牙要等下一次真机启动后验收。
 
-`prepare.py` reproduces the pinned public EFI baseline. On the original machine, the updated OpenCore, Lilu, VoodooI2C and Bluetooth EFI files were written and verified on disk. The separate system upgrade payload contains RTX driver 3.1 and GSP 620.70.06. All four GPU extensions in the recorded boot reported 2.5.2. GPU acceleration, 120 Hz, brightness, display blank/wake and Bluetooth on the upgraded combination require a subsequent hardware boot test.
+`prepare.py` reproduces the pinned public EFI baseline. On the original machine, the updated OpenCore, Lilu, VoodooI2C and Bluetooth EFI files were written and verified on disk. The auxiliary kernel collection on the system disk was verified to contain all four GPU extensions at 3.1 and the 3.6.9d5 audio extension. Matching GSP 620.70.06 firmware and the brightness controller adapted for 3.1 were installed. The running session still uses the 2.5.2 GPU driver from the pre-upgrade boot. GPU acceleration, 120 Hz, brightness, display blank/wake and Bluetooth on the upgraded combination require a subsequent hardware boot test.
 
 | 组件 / Component | 已启动基线 / Booted baseline | 重装目标 / Kit target | 版本来源及说明 / Provenance and status |
 |---|---|---|---|
